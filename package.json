@@ -1,0 +1,23 @@
+{
+  "name": "aba",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "express-session": "^1.19.0",
+    "firebase-admin": "^14.0.0",
+    "node-telegram-bot-api": "^1.1.2",
+    "playwright": "^1.61.0",
+    "qrcode": "^1.5.4"
+  }
+}
